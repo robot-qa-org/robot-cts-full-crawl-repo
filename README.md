@@ -1,2 +1,3 @@
 # robot-cts-full-crawl-repo
-Robot CTS GitHub connector fixtures
+
+Fixture of github/01.full_crawl (re-crawls of one branch).
